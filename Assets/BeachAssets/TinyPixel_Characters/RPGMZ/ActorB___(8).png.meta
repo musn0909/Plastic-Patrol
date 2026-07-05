@@ -1,0 +1,2925 @@
+fileFormatVersion: 2
+guid: 1464bfcf2d5e16642bedc088b6aab9b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7820644484900148786
+    second: ActorB___(8)_0
+  - first:
+      213: 6101563163507558558
+    second: ActorB___(8)_1
+  - first:
+      213: 7073997302961373398
+    second: ActorB___(8)_2
+  - first:
+      213: 7171058604216377248
+    second: ActorB___(8)_3
+  - first:
+      213: 3025082085438883144
+    second: ActorB___(8)_4
+  - first:
+      213: -853946611701774669
+    second: ActorB___(8)_5
+  - first:
+      213: -7943073159041410711
+    second: ActorB___(8)_6
+  - first:
+      213: -4470553218922163439
+    second: ActorB___(8)_7
+  - first:
+      213: -2646220524395164188
+    second: ActorB___(8)_8
+  - first:
+      213: -4160874699433070308
+    second: ActorB___(8)_9
+  - first:
+      213: -7241907905571590172
+    second: ActorB___(8)_10
+  - first:
+      213: -6811361315824231156
+    second: ActorB___(8)_11
+  - first:
+      213: 1258069642597740445
+    second: ActorB___(8)_12
+  - first:
+      213: -9223225105158353848
+    second: ActorB___(8)_13
+  - first:
+      213: 8227732472984410977
+    second: ActorB___(8)_14
+  - first:
+      213: -7077965784754568193
+    second: ActorB___(8)_15
+  - first:
+      213: -2674472080588403059
+    second: ActorB___(8)_16
+  - first:
+      213: -5000071925315955879
+    second: ActorB___(8)_17
+  - first:
+      213: -4802089168741054926
+    second: ActorB___(8)_18
+  - first:
+      213: -8698684404482688409
+    second: ActorB___(8)_19
+  - first:
+      213: -8567508519368086685
+    second: ActorB___(8)_20
+  - first:
+      213: 7760710962400891960
+    second: ActorB___(8)_21
+  - first:
+      213: 2665999812758185411
+    second: ActorB___(8)_22
+  - first:
+      213: -3222551163384103324
+    second: ActorB___(8)_23
+  - first:
+      213: -5174768676600253808
+    second: ActorB___(8)_24
+  - first:
+      213: 6173644836090213419
+    second: ActorB___(8)_25
+  - first:
+      213: 7561147302369535882
+    second: ActorB___(8)_26
+  - first:
+      213: 6411145039248367959
+    second: ActorB___(8)_27
+  - first:
+      213: -8291986194489018278
+    second: ActorB___(8)_28
+  - first:
+      213: 2420400823445014690
+    second: ActorB___(8)_29
+  - first:
+      213: -3209529001348680648
+    second: ActorB___(8)_30
+  - first:
+      213: 7497121979653523862
+    second: ActorB___(8)_31
+  - first:
+      213: 3793797888719921249
+    second: ActorB___(8)_32
+  - first:
+      213: 2317112935687566926
+    second: ActorB___(8)_33
+  - first:
+      213: -5893003972094508888
+    second: ActorB___(8)_34
+  - first:
+      213: -300266382445419214
+    second: ActorB___(8)_35
+  - first:
+      213: -2241505303302774819
+    second: ActorB___(8)_36
+  - first:
+      213: -4048392332532475800
+    second: ActorB___(8)_37
+  - first:
+      213: 3261984159939142177
+    second: ActorB___(8)_38
+  - first:
+      213: -505379587446126993
+    second: ActorB___(8)_39
+  - first:
+      213: -7733132314635047269
+    second: ActorB___(8)_40
+  - first:
+      213: -653802646579247503
+    second: ActorB___(8)_41
+  - first:
+      213: -7225225817520531533
+    second: ActorB___(8)_42
+  - first:
+      213: -9090403566293028656
+    second: ActorB___(8)_43
+  - first:
+      213: -1153403680819100719
+    second: ActorB___(8)_44
+  - first:
+      213: 6508832177732055951
+    second: ActorB___(8)_45
+  - first:
+      213: 2590195927241716403
+    second: ActorB___(8)_46
+  - first:
+      213: -1212346318281129926
+    second: ActorB___(8)_47
+  - first:
+      213: -2320758122873355035
+    second: ActorB___(8)_48
+  - first:
+      213: -3907192206947162626
+    second: ActorB___(8)_49
+  - first:
+      213: -8530422799304854231
+    second: ActorB___(8)_50
+  - first:
+      213: 6783463109357928252
+    second: ActorB___(8)_51
+  - first:
+      213: 6494971324325834848
+    second: ActorB___(8)_52
+  - first:
+      213: 2527526626140278340
+    second: ActorB___(8)_53
+  - first:
+      213: -4816230469557969217
+    second: ActorB___(8)_54
+  - first:
+      213: 5389015348946062169
+    second: ActorB___(8)_55
+  - first:
+      213: 4277825317227769520
+    second: ActorB___(8)_56
+  - first:
+      213: 8535865166588531017
+    second: ActorB___(8)_57
+  - first:
+      213: 7727878763835607036
+    second: ActorB___(8)_58
+  - first:
+      213: 402808814517233431
+    second: ActorB___(8)_59
+  - first:
+      213: 7422028484915227663
+    second: ActorB___(8)_60
+  - first:
+      213: -941540161639900404
+    second: ActorB___(8)_61
+  - first:
+      213: 3159727991502337179
+    second: ActorB___(8)_62
+  - first:
+      213: -3759181600835098695
+    second: ActorB___(8)_63
+  - first:
+      213: 6102147879735657910
+    second: ActorB___(8)_64
+  - first:
+      213: 8658539692921307192
+    second: ActorB___(8)_65
+  - first:
+      213: -4820977551045968115
+    second: ActorB___(8)_66
+  - first:
+      213: 6483690922334496774
+    second: ActorB___(8)_67
+  - first:
+      213: -2245426002368539264
+    second: ActorB___(8)_68
+  - first:
+      213: 8473837043073054045
+    second: ActorB___(8)_69
+  - first:
+      213: -3852475974889680117
+    second: ActorB___(8)_70
+  - first:
+      213: 8738742920694064119
+    second: ActorB___(8)_71
+  - first:
+      213: 287583415010023350
+    second: ActorB___(8)_72
+  - first:
+      213: -7310850340159453499
+    second: ActorB___(8)_73
+  - first:
+      213: -3203165821474572255
+    second: ActorB___(8)_74
+  - first:
+      213: 2026626192380100453
+    second: ActorB___(8)_75
+  - first:
+      213: -8763686064536865855
+    second: ActorB___(8)_76
+  - first:
+      213: 98539151343328978
+    second: ActorB___(8)_77
+  - first:
+      213: -2495271664710079801
+    second: ActorB___(8)_78
+  - first:
+      213: -28310324192698840
+    second: ActorB___(8)_79
+  - first:
+      213: -500029398783771312
+    second: ActorB___(8)_80
+  - first:
+      213: -6006829966462300794
+    second: ActorB___(8)_81
+  - first:
+      213: 7521268460248154651
+    second: ActorB___(8)_82
+  - first:
+      213: -5401631004575096475
+    second: ActorB___(8)_83
+  - first:
+      213: -7874631853741539403
+    second: ActorB___(8)_84
+  - first:
+      213: -3857161744706009121
+    second: ActorB___(8)_85
+  - first:
+      213: 3681368392265487363
+    second: ActorB___(8)_86
+  - first:
+      213: 666144878744208362
+    second: ActorB___(8)_87
+  - first:
+      213: -906224844855100614
+    second: ActorB___(8)_88
+  - first:
+      213: -2931685146000158788
+    second: ActorB___(8)_89
+  - first:
+      213: -8653618595616503648
+    second: ActorB___(8)_90
+  - first:
+      213: 3899493744911739661
+    second: ActorB___(8)_91
+  - first:
+      213: -6872114344807125438
+    second: ActorB___(8)_92
+  - first:
+      213: 8291636402254168688
+    second: ActorB___(8)_93
+  - first:
+      213: -5539949875991498290
+    second: ActorB___(8)_94
+  - first:
+      213: 2319080177321057685
+    second: ActorB___(8)_95
+  - first:
+      213: -6499924198391663372
+    second: ActorB___(8)_96
+  - first:
+      213: -8015012451762442488
+    second: ActorB___(8)_97
+  - first:
+      213: -4350476030755481025
+    second: ActorB___(8)_98
+  - first:
+      213: -161557837181790293
+    second: ActorB___(8)_99
+  - first:
+      213: -796303170186458948
+    second: ActorB___(8)_100
+  - first:
+      213: 5861081725042147324
+    second: ActorB___(8)_101
+  - first:
+      213: 7088742646246681755
+    second: ActorB___(8)_102
+  - first:
+      213: 5429204473992679968
+    second: ActorB___(8)_103
+  - first:
+      213: -1561937159332047136
+    second: ActorB___(8)_104
+  - first:
+      213: -4803664953462210432
+    second: ActorB___(8)_105
+  - first:
+      213: 7748352324238601824
+    second: ActorB___(8)_106
+  - first:
+      213: -3330448343156305045
+    second: ActorB___(8)_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ActorB___(8)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236571539b2888c60800000000000000
+      internalID: 7820644484900148786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e980a77ae5b1da450800000000000000
+      internalID: 6101563163507558558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d085114113eb2260800000000000000
+      internalID: 7073997302961373398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_3
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af53df7ec7b48360800000000000000
+      internalID: 7171058604216377248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8458bfe01204bf920800000000000000
+      internalID: 3025082085438883144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_5
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b60e50c41c2624f0800000000000000
+      internalID: -853946611701774669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969956acb0984c190800000000000000
+      internalID: -7943073159041410711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1135aac888765f1c0800000000000000
+      internalID: -4470553218922163439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_8
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed041e047cb64bd0800000000000000
+      internalID: -2646220524395164188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11b161918a9146c0800000000000000
+      internalID: -4160874699433070308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_10
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efef4011239f7b90800000000000000
+      internalID: -7241907905571590172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_11
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d957da8fe2971a0800000000000000
+      internalID: -6811361315824231156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_12
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fadb5acaf857110800000000000000
+      internalID: 1258069642597740445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_13
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c429332a5800080800000000000000
+      internalID: -9223225105158353848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_14
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b9e2f7717ce2270800000000000000
+      internalID: 8227732472984410977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_15
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3c5539e9306cd90800000000000000
+      internalID: -7077965784754568193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_16
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e04da00dd52ead0800000000000000
+      internalID: -2674472080588403059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_17
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9539320531d2c9ab0800000000000000
+      internalID: -5000071925315955879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_18
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2364075f75d8b5db0800000000000000
+      internalID: -4802089168741054926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_19
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a34992f90184780800000000000000
+      internalID: -8698684404482688409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_20
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36baeece4681a1980800000000000000
+      internalID: -8567508519368086685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_21
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 287
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8349266908593bb60800000000000000
+      internalID: 7760710962400891960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_22
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5a5b264b88ff420800000000000000
+      internalID: 2665999812758185411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_23
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 335
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ef7fb6ac23743d0800000000000000
+      internalID: -3222551163384103324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 49
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0927c644e478f28b0800000000000000
+      internalID: -5174768676600253808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24f490e4413da550800000000000000
+      internalID: 6173644836090213419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87a32c29679ee860800000000000000
+      internalID: 7561147302369535882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_27
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75128eb0276f8f850800000000000000
+      internalID: 6411145039248367959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_28
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58f90b2d72fcec80800000000000000
+      internalID: -8291986194489018278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_29
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8c08f99bdf69120800000000000000
+      internalID: 2420400823445014690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_30
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8343c4ac0667573d0800000000000000
+      internalID: -3209529001348680648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_31
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699850318b02b0860800000000000000
+      internalID: 7497121979653523862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_32
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16027c2541746a430800000000000000
+      internalID: 3793797888719921249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_33
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46be1c30f9082020800000000000000
+      internalID: 2317112935687566926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_34
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0475f1c18d73ea0800000000000000
+      internalID: -5893003972094508888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_35
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2356958e05d35dbf0800000000000000
+      internalID: -300266382445419214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_36
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfdb7a7dc294e0e0800000000000000
+      internalID: -2241505303302774819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_37
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8689cf37f9831d7c0800000000000000
+      internalID: -4048392332532475800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_38
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122af1c8f45e44d20800000000000000
+      internalID: 3261984159939142177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_39
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f664a8d51f78cf8f0800000000000000
+      internalID: -505379587446126993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_40
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e6519b1256ea490800000000000000
+      internalID: -7733132314635047269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_41
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1760f69f4f93de6f0800000000000000
+      internalID: -653802646579247503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_42
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b715bc5667dabb90800000000000000
+      internalID: -7225225817520531533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_43
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0f8269e1668d180800000000000000
+      internalID: -9090403566293028656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_44
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3462a96794effe0800000000000000
+      internalID: -1153403680819100719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_45
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 191
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83f9506164045a50800000000000000
+      internalID: 6508832177732055951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_46
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2f7ede87932f320800000000000000
+      internalID: 2590195927241716403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_47
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 239
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30c9126271ec2fe0800000000000000
+      internalID: -1212346318281129926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 49
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4088c78c20bcfd0800000000000000
+      internalID: -2320758122873355035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_49
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef56db3936dd6c9c0800000000000000
+      internalID: -3907192206947162626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_50
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9257a8ff8a9dd9980800000000000000
+      internalID: -8530422799304854231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_51
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ffe34f1c3b32e50800000000000000
+      internalID: 6783463109357928252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_52
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0603ac4f106c22a50800000000000000
+      internalID: 6494971324325834848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_53
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ece673314931320800000000000000
+      internalID: 2527526626140278340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_54
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe9599c7ef492db0800000000000000
+      internalID: -4816230469557969217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_55
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bce0b58e0a9ca40800000000000000
+      internalID: 5389015348946062169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_56
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bea88c0673ed5b30800000000000000
+      internalID: 4277825317227769520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_57
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941d321e42c757670800000000000000
+      internalID: 8535865166588531017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_58
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7c4b9aac0fe3b60800000000000000
+      internalID: 7727878763835607036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_59
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71722bd8b70179500800000000000000
+      internalID: 402808814517233431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_60
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce33c5597500760800000000000000
+      internalID: 7422028484915227663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_61
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b90b3263afee2f0800000000000000
+      internalID: -941540161639900404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_62
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94fa580edb99db20800000000000000
+      internalID: 3159727991502337179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_63
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b72a044044b4dbc0800000000000000
+      internalID: -3759181600835098695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_64
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50c828a2f2fa450800000000000000
+      internalID: 6102147879735657910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_65
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830c13ec9ff492870800000000000000
+      internalID: 8658539692921307192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_66
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fb5cfb572781db0800000000000000
+      internalID: -4820977551045968115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_67
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6082c23ba82baf950800000000000000
+      internalID: 6483690922334496774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_68
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085d56792f4a6d0e0800000000000000
+      internalID: -2245426002368539264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_69
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 95
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d557ae4f4ed199570800000000000000
+      internalID: 8473837043073054045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_70
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0359fa1381498ac0800000000000000
+      internalID: -3852475974889680117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_71
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 143
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3ed63f260464970800000000000000
+      internalID: 8738742920694064119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 49
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b757fe9793bdf300800000000000000
+      internalID: 287583415010023350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_73
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c680c4a954aa8a90800000000000000
+      internalID: -7310850340159453499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_74
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128f55e08a11c83d0800000000000000
+      internalID: -3203165821474572255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_75
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f7151d8c5002c10800000000000000
+      internalID: 2026626192380100453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_76
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c33d30d4f1216680800000000000000
+      internalID: -8763686064536865855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_77
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de994806d41e5100800000000000000
+      internalID: 98539151343328978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_78
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caabd634a30f5dd0800000000000000
+      internalID: -2495271664710079801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_79
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e940ff8eb6b9ff0800000000000000
+      internalID: -28310324192698840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_80
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dbd3c39e98f09f0800000000000000
+      internalID: -500029398783771312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_81
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dc7d698f373aca0800000000000000
+      internalID: -6006829966462300794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_82
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12c071b0d9e06860800000000000000
+      internalID: 7521268460248154651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_83
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561a09c683d8905b0800000000000000
+      internalID: -5401631004575096475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_84
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf72c4fc00b7b290800000000000000
+      internalID: -7874631853741539403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_85
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7829d44db987ac0800000000000000
+      internalID: -3857161744706009121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_86
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304d55c4c09d61330800000000000000
+      internalID: 3681368392265487363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_87
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae38e72ec3f9e3900800000000000000
+      internalID: 666144878744208362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_88
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b37c31e417c63f0800000000000000
+      internalID: -906224844855100614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_89
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf0f5774ef8057d0800000000000000
+      internalID: -2931685146000158788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_90
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a840927cbb28e780800000000000000
+      internalID: -8653618595616503648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_91
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b625d86e8cd1630800000000000000
+      internalID: 3899493744911739661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_92
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea7e5d96851a0a0800000000000000
+      internalID: -6872114344807125438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_93
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 0
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072ce0b706fc11370800000000000000
+      internalID: 8291636402254168688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_94
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1be0090f42e13b0800000000000000
+      internalID: -5539949875991498290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_95
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 47
+        width: 50
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d1fde52270f2020800000000000000
+      internalID: 2319080177321057685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_96
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f436ef2161abc5a0800000000000000
+      internalID: -6499924198391663372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_97
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fed56f3a4f4c090800000000000000
+      internalID: -8015012451762442488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_98
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ad7fe891100a3c0800000000000000
+      internalID: -4350476030755481025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_99
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba75918c00802cdf0800000000000000
+      internalID: -161557837181790293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_100
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8c4875c76f2f4f0800000000000000
+      internalID: -796303170186458948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_101
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffbbac86ceb65150800000000000000
+      internalID: 5861081725042147324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_102
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c22b501e5406260800000000000000
+      internalID: 7088742646246681755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_103
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0229b4534b8685b40800000000000000
+      internalID: 5429204473992679968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_104
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6d788dd62e25ae0800000000000000
+      internalID: -1561937159332047136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_105
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08044ecfc24f55db0800000000000000
+      internalID: -4803664953462210432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_106
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e60d8e26da78b60800000000000000
+      internalID: 7748352324238601824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ActorB___(8)_107
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63516b90eed7c1d0800000000000000
+      internalID: -3330448343156305045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ActorB___(8)_0: 7820644484900148786
+      ActorB___(8)_1: 6101563163507558558
+      ActorB___(8)_10: -7241907905571590172
+      ActorB___(8)_100: -796303170186458948
+      ActorB___(8)_101: 5861081725042147324
+      ActorB___(8)_102: 7088742646246681755
+      ActorB___(8)_103: 5429204473992679968
+      ActorB___(8)_104: -1561937159332047136
+      ActorB___(8)_105: -4803664953462210432
+      ActorB___(8)_106: 7748352324238601824
+      ActorB___(8)_107: -3330448343156305045
+      ActorB___(8)_11: -6811361315824231156
+      ActorB___(8)_12: 1258069642597740445
+      ActorB___(8)_13: -9223225105158353848
+      ActorB___(8)_14: 8227732472984410977
+      ActorB___(8)_15: -7077965784754568193
+      ActorB___(8)_16: -2674472080588403059
+      ActorB___(8)_17: -5000071925315955879
+      ActorB___(8)_18: -4802089168741054926
+      ActorB___(8)_19: -8698684404482688409
+      ActorB___(8)_2: 7073997302961373398
+      ActorB___(8)_20: -8567508519368086685
+      ActorB___(8)_21: 7760710962400891960
+      ActorB___(8)_22: 2665999812758185411
+      ActorB___(8)_23: -3222551163384103324
+      ActorB___(8)_24: -5174768676600253808
+      ActorB___(8)_25: 6173644836090213419
+      ActorB___(8)_26: 7561147302369535882
+      ActorB___(8)_27: 6411145039248367959
+      ActorB___(8)_28: -8291986194489018278
+      ActorB___(8)_29: 2420400823445014690
+      ActorB___(8)_3: 7171058604216377248
+      ActorB___(8)_30: -3209529001348680648
+      ActorB___(8)_31: 7497121979653523862
+      ActorB___(8)_32: 3793797888719921249
+      ActorB___(8)_33: 2317112935687566926
+      ActorB___(8)_34: -5893003972094508888
+      ActorB___(8)_35: -300266382445419214
+      ActorB___(8)_36: -2241505303302774819
+      ActorB___(8)_37: -4048392332532475800
+      ActorB___(8)_38: 3261984159939142177
+      ActorB___(8)_39: -505379587446126993
+      ActorB___(8)_4: 3025082085438883144
+      ActorB___(8)_40: -7733132314635047269
+      ActorB___(8)_41: -653802646579247503
+      ActorB___(8)_42: -7225225817520531533
+      ActorB___(8)_43: -9090403566293028656
+      ActorB___(8)_44: -1153403680819100719
+      ActorB___(8)_45: 6508832177732055951
+      ActorB___(8)_46: 2590195927241716403
+      ActorB___(8)_47: -1212346318281129926
+      ActorB___(8)_48: -2320758122873355035
+      ActorB___(8)_49: -3907192206947162626
+      ActorB___(8)_5: -853946611701774669
+      ActorB___(8)_50: -8530422799304854231
+      ActorB___(8)_51: 6783463109357928252
+      ActorB___(8)_52: 6494971324325834848
+      ActorB___(8)_53: 2527526626140278340
+      ActorB___(8)_54: -4816230469557969217
+      ActorB___(8)_55: 5389015348946062169
+      ActorB___(8)_56: 4277825317227769520
+      ActorB___(8)_57: 8535865166588531017
+      ActorB___(8)_58: 7727878763835607036
+      ActorB___(8)_59: 402808814517233431
+      ActorB___(8)_6: -7943073159041410711
+      ActorB___(8)_60: 7422028484915227663
+      ActorB___(8)_61: -941540161639900404
+      ActorB___(8)_62: 3159727991502337179
+      ActorB___(8)_63: -3759181600835098695
+      ActorB___(8)_64: 6102147879735657910
+      ActorB___(8)_65: 8658539692921307192
+      ActorB___(8)_66: -4820977551045968115
+      ActorB___(8)_67: 6483690922334496774
+      ActorB___(8)_68: -2245426002368539264
+      ActorB___(8)_69: 8473837043073054045
+      ActorB___(8)_7: -4470553218922163439
+      ActorB___(8)_70: -3852475974889680117
+      ActorB___(8)_71: 8738742920694064119
+      ActorB___(8)_72: 287583415010023350
+      ActorB___(8)_73: -7310850340159453499
+      ActorB___(8)_74: -3203165821474572255
+      ActorB___(8)_75: 2026626192380100453
+      ActorB___(8)_76: -8763686064536865855
+      ActorB___(8)_77: 98539151343328978
+      ActorB___(8)_78: -2495271664710079801
+      ActorB___(8)_79: -28310324192698840
+      ActorB___(8)_8: -2646220524395164188
+      ActorB___(8)_80: -500029398783771312
+      ActorB___(8)_81: -6006829966462300794
+      ActorB___(8)_82: 7521268460248154651
+      ActorB___(8)_83: -5401631004575096475
+      ActorB___(8)_84: -7874631853741539403
+      ActorB___(8)_85: -3857161744706009121
+      ActorB___(8)_86: 3681368392265487363
+      ActorB___(8)_87: 666144878744208362
+      ActorB___(8)_88: -906224844855100614
+      ActorB___(8)_89: -2931685146000158788
+      ActorB___(8)_9: -4160874699433070308
+      ActorB___(8)_90: -8653618595616503648
+      ActorB___(8)_91: 3899493744911739661
+      ActorB___(8)_92: -6872114344807125438
+      ActorB___(8)_93: 8291636402254168688
+      ActorB___(8)_94: -5539949875991498290
+      ActorB___(8)_95: 2319080177321057685
+      ActorB___(8)_96: -6499924198391663372
+      ActorB___(8)_97: -8015012451762442488
+      ActorB___(8)_98: -4350476030755481025
+      ActorB___(8)_99: -161557837181790293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
